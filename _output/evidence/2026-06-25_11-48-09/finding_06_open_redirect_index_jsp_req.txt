@@ -1,0 +1,5 @@
+GET /index.jsp?content=https%3A%2F%2Fevil.com HTTP/1.1
+Host: altoro.testfire.net
+User-Agent: zentry-trail/1.0
+
+# Injected payload: https://evil.com

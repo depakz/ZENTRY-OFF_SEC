@@ -1,0 +1,16 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+.env.local/
+# Binaries & Large Tools
+bin/
+tools/archives/
+*.zip
+*.tar.gz
+
+# Project Outputs
+output/
+reports/
+logs/
+pipeline_run.log

@@ -1,0 +1,5 @@
+GET /search.jsp?query=%3Cu%3Ezentry_reflected_xss_search%3C/u%3E HTTP/1.1
+Host: altoro.testfire.net
+User-Agent: zentry-trail/1.0
+
+# Injected payload: <u>zentry_reflected_xss_search</u>
