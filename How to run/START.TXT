@@ -1,1 +1,7 @@
+change the file name into zentry
+
+Activate venv: source /home/dk/Downloads/zentry/venv/bin/activate (change it to youre file path)
+
+pip install -r requirements.txt
+
 python3 main.py -u "http://altoro.testfire.net"
